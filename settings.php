@@ -24,7 +24,8 @@
 
 defined('MOODLE_INTERNAL') || die;
 
-if ($hassiteconfig) { // Needs this condition or there is error on login page.
+if ($hassiteconfig) {
+    // Needs this condition or there is error on login page.
     $ADMIN->add(
         'courses',
         new admin_externalpage(
