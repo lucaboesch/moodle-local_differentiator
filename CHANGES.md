@@ -4,6 +4,15 @@ moodle-local_differentiator
 Changes
 -------
 
+### v5.3-r3
+
+* 2026-12-01 - Updated webpack-dev-server to 6.1.0.
+* 2026-12-01 - Removed websocket-driver.
+* 2026-12-01 - Updated http-proxy-middleware to 2.0.12.
+* 2026-12-01 - Updated terser to 5.51.4.
+* 2026-12-01 - Updated cross-spawn to 7.1.2.
+* 2026-12-01 - Updated minimatch to 11.0.10.
+
 ### v5.3-r2
 
 * 2026-11-01 - Updated minimatch to 11.0.1.

@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_differentiator';
-$plugin->release = 'v5.3-r2';
-$plugin->version = 2026110100;
+$plugin->release = 'v5.3-r3';
+$plugin->version = 2026120100;
 $plugin->requires = 2020061500;
 $plugin->maturity = MATURITY_STABLE;
 $plugin->supported = [39, 503];
