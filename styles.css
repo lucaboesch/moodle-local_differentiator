@@ -6,6 +6,10 @@
     text-align: left;
 }
 
+#page-local-differentiator-index .learninggoals-edit-add-form button.ps-0 {
+    text-align: start;
+}
+
 #page-local-differentiator-index #local-differentiator-app .learninggoals-edit-list {
     padding-top: 1rem;
 }
